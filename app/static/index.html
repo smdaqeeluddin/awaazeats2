@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#13251f" />
+  <meta name="description" content="AwaazEats helps busy people order smarter with multilingual voice conversations." />
+  <title>AwaazEats 2.0 — Your food, your voice</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="AwaazEats home"><span class="brand-mark">a<span>e</span></span><span class="brand-name">awaaz<span>eats</span><small>FOOD, WITHOUT THE FUSS</small></span></a>
+      <nav class="topnav"><a class="active" href="#discover">Discover</a><a href="#how">How it works</a><span class="location-pill"><i></i> Bengaluru · Demo food court</span></nav>
+      <button class="profile-btn" title="Guest profile">G</button>
+    </header>
+
+    <main id="home">
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> THE SMARTER WAY TO TAKE A LUNCH BREAK</div>
+          <h1>Your break is short.<br/><em>Your choices shouldn't be.</em></h1>
+          <p>Tell us what you need in your own words. We'll find a meal that fits your time, taste and budget — without the queue-hopping.</p>
+          <div class="hero-stats"><div><b>4</b><span>Indian languages</span></div><div><b>12+</b><span>curated meals</span></div><div><b>60s</b><span>ordering goal</span></div></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a healthy lunch bowl">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="food-bowl"><div class="bowl-rim"><span class="food-leaf">🌿</span><span class="food-tomato">🍅</span><span class="food-rice">🍚</span><span class="food-protein">🧆</span><span class="food-greens">🥬</span></div></div>
+          <div class="floating-note note-time"><span>⏱</span><div><b>8 min</b><small>prep time</small></div></div>
+          <div class="floating-note note-protein"><span>💪</span><div><b>24g protein</b><small>good energy</small></div></div>
+          <div class="hero-spark spark-a">✳</div><div class="hero-spark spark-b">✦</div>
+        </div>
+        <div class="hero-bottom"><span>MADE FOR THE MOMENTS BETWEEN MEETINGS</span><span>SCROLL TO FIND YOUR NEXT FAVOURITE ↓</span></div>
+      </section>
+
+      <section class="workspace">
+        <div class="section-heading"><div><span class="section-kicker">YOUR PERSONAL FOOD GUIDE</span><h2>What sounds good today?</h2></div><div class="live-badge"><span></span> 6 stalls · Open now</div></div>
+        <div class="assistant-layout">
+          <section class="assistant-card">
+            <div class="assistant-head"><div class="assistant-avatar">✳</div><div><b>Meet Awaaz</b><span>Your multilingual food companion</span></div><span class="online-tag">● ONLINE</span></div>
+            <div class="assistant-prompt"><span class="prompt-icon">✦</span><div><b>Say it naturally. I'll remember the details.</b><p>Try: “I have 15 minutes, vegetarian, high protein and under ₹150.”</p></div></div>
+            <div class="conversation" id="conversation" aria-live="polite">
+              <div class="message assistant-message"><div class="mini-avatar">✳</div><div class="bubble"><p>Hey there! 👋 I'm Awaaz. Tell me your time, budget, food preference or anything you're craving. You can mix languages too.</p><span class="message-time">JUST NOW</span></div></div>
+            </div>
+            <div class="quick-prompts"><span>QUICK START</span><button data-prompt="I have 15 minutes, vegetarian, high protein and under 150 rupees">🥗 Quick & protein-rich</button><button data-prompt="Something light and mildly spicy under 100 rupees">🌶️ Light & mild</button><button data-prompt="Show me vegan food ready in 10 minutes">🌱 Vegan & quick</button></div>
+            <div class="composer">
+              <div class="composer-tools"><label class="language-select"><span>🌐</span><select id="language" aria-label="Voice language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="kn-IN">ಕನ್ನಡ</option><option value="ta-IN">தமிழ்</option></select></label><span class="voice-hint" id="voiceHint">Voice works best in Chrome</span></div>
+              <div class="input-row"><input id="chatInput" type="text" placeholder="Tell Awaaz what you're in the mood for…" autocomplete="off"/><button class="mic-btn" id="micBtn" aria-label="Start voice input" title="Speak"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"></path></svg></button><button class="send-btn" id="sendBtn" aria-label="Send message">↑</button></div>
+              <div class="privacy-note">🔒 Your preferences stay in this demo session. No real payment is taken.</div>
+            </div>
+          </section>
+
+          <aside class="recommendations-panel">
+            <div class="recommend-head"><div><span class="section-kicker">PICKED FOR YOUR PACE</span><h3>Today's shortlist</h3></div><span class="sparkle">✧</span></div>
+            <div class="recommend-context" id="recommendContext"><span class="context-icon">✦</span><span>Tell Awaaz your preferences to personalise these picks.</span></div>
+            <div id="recommendations" class="recommendations-list"><div class="empty-state"><div class="empty-illustration">🥣</div><b>Your next good meal is here.</b><p>Share your budget, time or food preference and we'll narrow it down.</p></div></div>
+            <button class="browse-all" id="browseAll">Explore all meals <span>↗</span></button>
+            <div class="trust-note"><span>✓</span><div><b>Real menu. Clear details.</b><small>Prices, prep times and nutrition are from our demo menu.</small></div></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading menu-title"><div><span class="section-kicker">THE FOOD COURT, WITHOUT THE WALK</span><h2>Good food. Less guesswork.</h2><p>Explore what's cooking across our demo food court.</p></div><div class="menu-search"><span>⌕</span><input id="menuSearch" placeholder="Search meals or stalls…"/></div></div>
+        <div class="filter-row"><button class="filter-chip active" data-filter="all">All meals <span id="allCount">12</span></button><button class="filter-chip" data-filter="vegetarian">🥬 Vegetarian</button><button class="filter-chip" data-filter="vegan">🌱 Vegan</button><button class="filter-chip" data-filter="non-vegetarian">🍗 Non-veg</button><button class="filter-chip" data-filter="quick">⚡ Under 7 min</button><button class="filter-chip" data-filter="protein">💪 High protein</button></div>
+        <div class="menu-grid" id="menuGrid"><div class="loading-state">Getting the menu ready…</div></div>
+      </section>
+
+      <section class="how-section" id="how"><div class="how-intro"><span class="section-kicker">LESS WAITING. MORE LIVING.</span><h2>A better lunch,<br/><em>in three simple steps.</em></h2><p>Designed for busy people in noisy food courts — where every minute matters.</p></div><div class="steps"><article><span class="step-number">01</span><div class="step-icon">🎙️</div><h3>Tell us what matters</h3><p>Speak or type in English, Hindi, Kannada or Tamil. Mention your budget, time and preferences in one go.</p></article><article><span class="step-number">02</span><div class="step-icon">✦</div><h3>Get a smarter shortlist</h3><p>Awaaz remembers your constraints and compares real menu items, prices, protein and prep times.</p></article><article><span class="step-number">03</span><div class="step-icon">🎟️</div><h3>Confirm & collect</h3><p>Review your exact order, confirm the demo checkout and collect with your pickup token.</p></article></div></section>
+
+      <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">a<span>e</span></span><span class="brand-name">awaaz<span>eats</span><small>FOOD, WITHOUT THE FUSS</small></span></a><div><b>Good food should fit real life.</b><span>A student-built prototype for more accessible food ordering.</span></div><span class="footer-meta">AWAazeats 2.0 · DEMO BUILD</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="orderModal" hidden><section class="order-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Close">×</button><span class="section-kicker">ONE LAST LOOK</span><h2 id="modalTitle">Review your order</h2><div id="modalItem"></div><label class="name-label" for="customerName">Name for pickup</label><input id="customerName" value="Guest" maxlength="60"/><div class="payment-disclaimer">🔒 Demo checkout only. No real payment, UPI transfer or card charge will happen.</div><button class="confirm-btn" id="confirmOrder">Confirm demo order <span>→</span></button><p class="modal-footnote">By confirming, you authorise a simulated order only.</p></section></div>
+  <div class="modal-backdrop" id="successModal" hidden><section class="success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle"><button class="modal-close" id="closeSuccess" aria-label="Close">×</button><div class="success-check">✓</div><span class="section-kicker">YOU'RE ALL SET</span><h2 id="successTitle">Order confirmed.</h2><p class="success-copy">Your demo order is ready in the system. Show this token at the pickup counter.</p><div class="pickup-ticket"><div><span>PICKUP TOKEN</span><b id="pickupToken">----</b><small id="pickupOrderId">ORDER ID</small></div><img id="pickupQr" alt="Pickup QR code"/></div><div class="success-order" id="successOrder"></div><p class="modal-footnote">Demo only · No real payment was collected.</p><button class="confirm-btn" id="doneBtn">Done <span>✓</span></button></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

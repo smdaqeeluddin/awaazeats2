@@ -1,0 +1,7 @@
+services:
+  awaazeats:
+    build: .
+    container_name: awaazeats2
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
