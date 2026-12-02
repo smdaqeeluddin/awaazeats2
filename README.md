@@ -64,7 +64,7 @@ Open http://localhost:8000. Stop the app with `Ctrl+C`; to stop and remove the c
 5. Wait for deployment to finish. Open the generated `https://...onrender.com` URL and test `/api/health`.
 6. Free services may sleep when inactive and can take time to wake. Do not present the live link as guaranteed always-on.
 
-## Demo flow to show judges
+## Demo flow 
 
 1. Open the app and explain the lunch-break problem.
 2. Click the quick prompt **Quick & protein-rich** or say/type: `I have 15 minutes, vegetarian, high protein and under 150 rupees`.
@@ -83,7 +83,7 @@ Open http://localhost:8000. Stop the app with `Ctrl+C`; to stop and remove the c
 - `GET /api/orders/{order_id}` — retrieve a demo order.
 - `GET /api/orders/{order_id}/qr` — pickup QR image.
 
-## Important limitations (be transparent in the pitch)
+## Important limitations 
 
 - The current prototype uses a deterministic conversational parser and ranking engine, not a fine-tuned LLM. This makes the core demo reproducible without API credentials. Adaption AI fine-tuning (SFT/DPO) is a planned next stage and must only be claimed as completed after training and evaluation have actually been run.
 - Browser speech recognition and speech synthesis are provided by the browser/device. Support and accuracy vary by browser, operating system, language and network. Use Chrome and allow microphone access for the best demo; text input remains available.
